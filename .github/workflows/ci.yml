@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       base_url:
-        description: "Uji website yang sudah terbit (misal https://fathussibyan.pages.dev). Kosongkan untuk uji build lokal."
+        description: "Uji website yang sudah terbit (misal https://fathussibyan-website.pages.dev). Kosongkan untuk uji build lokal."
         required: false
 
 permissions:

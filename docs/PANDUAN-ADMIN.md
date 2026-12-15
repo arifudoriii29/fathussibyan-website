@@ -4,7 +4,7 @@ Panel admin dipakai untuk mengubah isi website tanpa bantuan programmer. Perubah
 
 ## Masuk
 
-1. Buka `https://<alamat-website>/studio` (misal `https://fathussibyan.pages.dev/studio`).
+1. Buka `https://<alamat-website>/studio` (misal `https://fathussibyan-website.pages.dev/studio`).
 2. Masuk dengan akun Google atau email yang sudah diundang oleh admin utama.
 
 ## Apa yang bisa diubah
