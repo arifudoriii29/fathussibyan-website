@@ -1,6 +1,6 @@
 import type { Psb } from "./types";
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://fathussibyan.pages.dev").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://fathussibyan-website.pages.dev").replace(/\/$/, "");
 
 export const NAV = [
   { href: "/", label: "Beranda" },
