@@ -1,23 +1,12 @@
 import type { NextConfig } from "next";
 
+// Website dibuat sebagai file statis (output: "export") untuk Cloudflare Pages.
+// Header keamanan ada di public/_headers. Isi baru dari Sanity muncul setelah
+// build ulang otomatis lewat deploy hook (lihat README).
 const nextConfig: NextConfig = {
+  output: "export",
   poweredByHeader: false,
-  async headers() {
-    return [
-      {
-        source: "/:path*",
-        headers: [
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
-        ],
-      },
-      {
-        source: "/((?!studio).*)",
-        headers: [{ key: "X-Frame-Options", value: "SAMEORIGIN" }],
-      },
-    ];
-  },
+  images: { unoptimized: true },
 };
 
 export default nextConfig;

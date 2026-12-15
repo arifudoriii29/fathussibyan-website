@@ -4,7 +4,6 @@ import { SmartLink } from "@/components/SmartLink";
 import { getBerita, getSiteContent } from "@/lib/content";
 import { daftarHref, waLink } from "@/lib/site";
 
-export const revalidate = 60;
 
 export default async function Beranda() {
   const [c, berita] = await Promise.all([getSiteContent(), getBerita()]);

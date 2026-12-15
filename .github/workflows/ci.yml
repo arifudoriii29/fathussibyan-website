@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       base_url:
-        description: "Uji website yang sudah terbit (misal https://fathussibyan.vercel.app). Kosongkan untuk uji build lokal."
+        description: "Uji website yang sudah terbit (misal https://fathussibyan.pages.dev). Kosongkan untuk uji build lokal."
         required: false
 
 permissions:
@@ -22,7 +22,6 @@ jobs:
       matrix:
         browser: [chrome, firefox]
     env:
-      NEXT_PUBLIC_SANITY_PROJECT_ID: ${{ vars.NEXT_PUBLIC_SANITY_PROJECT_ID }}
       NEXT_PUBLIC_SANITY_DATASET: ${{ vars.NEXT_PUBLIC_SANITY_DATASET || 'production' }}
       EXPECTED_GFORM_URL: ${{ vars.EXPECTED_GFORM_URL }}
     steps:

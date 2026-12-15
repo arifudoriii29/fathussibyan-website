@@ -1,10 +1,10 @@
 # Panduan panel admin untuk pengurus
 
-Panel admin dipakai untuk mengubah isi website tanpa bantuan programmer. Perubahan tampil di website paling lama 1 menit setelah tombol **Publish** ditekan.
+Panel admin dipakai untuk mengubah isi website tanpa bantuan programmer. Perubahan tampil di website sekitar 2–3 menit setelah tombol **Publish** ditekan, karena website dibangun ulang otomatis.
 
 ## Masuk
 
-1. Buka `https://<alamat-website>/studio` (misal `https://fathussibyan.vercel.app/studio`).
+1. Buka `https://<alamat-website>/studio` (misal `https://fathussibyan.pages.dev/studio`).
 2. Masuk dengan akun Google atau email yang sudah diundang oleh admin utama.
 
 ## Apa yang bisa diubah

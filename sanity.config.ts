@@ -3,6 +3,7 @@ import { defineConfig } from "sanity";
 import { structureTool, type StructureResolver } from "sanity/structure";
 import { apiVersion, dataset, projectId } from "./sanity/env";
 import { schemaTypes, singletonTypes } from "./sanity/schemaTypes";
+import { DataAwalTool } from "./sanity/tools/DataAwal";
 
 const singletons = new Set<string>(singletonTypes);
 
@@ -32,7 +33,7 @@ export default defineConfig({
   name: "fathussibyan",
   title: "Admin Fathussibyan",
   basePath: "/studio",
-  projectId: projectId || "belum-diatur",
+  projectId,
   dataset,
   schema: {
     types: schemaTypes,
@@ -46,5 +47,9 @@ export default defineConfig({
         : input,
   },
   plugins: [structureTool({ structure })],
+  tools: (prev, { currentUser }) =>
+    currentUser?.roles.some((r) => r.name === "administrator")
+      ? [...prev, { name: "data-awal", title: "Data awal", component: DataAwalTool }]
+      : prev,
   apiVersion,
 });

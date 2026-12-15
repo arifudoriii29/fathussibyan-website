@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cards, PageHead, Programs } from "@/components/sections";
 import { getSiteContent } from "@/lib/content";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Pendidikan",
   description: "Jenjang MTs, MA, tahfidz Al-Qur'an, dan madrasah diniyah di Pondok Pesantren Fathussibyan.",

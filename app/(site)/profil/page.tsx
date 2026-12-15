@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cards, PageHead, Sambutan, Stats } from "@/components/sections";
 import { getSiteContent } from "@/lib/content";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Profil",
   description: "Sejarah, visi misi, sambutan pengasuh, dan nilai yang diajarkan di Pondok Pesantren Fathussibyan.",

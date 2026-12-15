@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cards, Life, PageHead } from "@/components/sections";
 import { getSiteContent } from "@/lib/content";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Kehidupan Santri",
   description: "Jadwal harian dan keseharian santri Pondok Pesantren Fathussibyan dari fajar hingga malam.",
