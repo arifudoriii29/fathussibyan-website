@@ -4,11 +4,8 @@ import { apiVersion, dataset, projectId, sanityConfigured } from "@/sanity/env";
 import { defaultBerita, defaultContent, defaultGaleri } from "./defaults";
 import type { Berita, FotoGaleri, SiteContent } from "./types";
 
-/** Berapa detik sampai perubahan di panel admin muncul di website. */
-export const REVALIDATE_SECONDS = 60;
-
 const client = sanityConfigured
-  ? createClient({ projectId, dataset, apiVersion, useCdn: true, perspective: "published" })
+  ? createClient({ projectId, dataset, apiVersion, useCdn: false, perspective: "published" })
   : null;
 
 const IMG = `{"src": asset->url, "alt": coalesce(alt, "")}`;
@@ -56,7 +53,7 @@ export function mergeContent<T>(base: T, override: unknown): T {
 async function fetchSafe<T>(query: string, params: Record<string, string> = {}): Promise<T | null> {
   if (!client) return null;
   try {
-    return await client.fetch<T>(query, params, { next: { revalidate: REVALIDATE_SECONDS } });
+    return await client.fetch<T>(query, params, { cache: "force-cache" });
   } catch (err) {
     console.error("[sanity] gagal mengambil konten, memakai isi contoh:", err);
     return null;

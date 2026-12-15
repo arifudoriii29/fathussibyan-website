@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { NewsGrid, PageHead } from "@/components/sections";
 import { getBerita } from "@/lib/content";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Berita",
   description: "Kegiatan, prestasi santri, dan pengumuman untuk wali santri Pondok Pesantren Fathussibyan.",

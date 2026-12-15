@@ -3,7 +3,6 @@ import { Cards, PageHead } from "@/components/sections";
 import { getSiteContent } from "@/lib/content";
 import { waLink } from "@/lib/site";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Kontak",
   description: "Alamat, peta, dan kontak WhatsApp Pondok Pesantren Fathussibyan di Cinangka, Serang, Banten.",

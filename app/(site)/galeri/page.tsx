@@ -3,7 +3,6 @@ import { PageHead } from "@/components/sections";
 import { getGaleri } from "@/lib/content";
 import { defaultGaleri } from "@/lib/defaults";
 
-export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Galeri",
   description: "Foto suasana belajar, kegiatan santri, dan lingkungan Pondok Pesantren Fathussibyan.",

@@ -5,7 +5,6 @@ import { PortableText } from "@portabletext/react";
 import { getBerita, getBeritaBySlug } from "@/lib/content";
 import { formatTanggal } from "@/lib/site";
 
-export const revalidate = 60;
 
 type Props = { params: Promise<{ slug: string }> };
 
