@@ -1,0 +1,33 @@
+{
+  "name": "fathussibyan-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test:e2e": "pytest tests",
+    "data-awal": "node scripts/buat-data-awal.ts"
+  },
+  "dependencies": {
+    "@portabletext/react": "^8.0.2",
+    "@sanity/client": "^8.18.0",
+    "next": "^16.5.1",
+    "next-sanity": "^13.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.0.0",
+    "server-only": "^0.0.1",
+    "styled-components": "^6.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

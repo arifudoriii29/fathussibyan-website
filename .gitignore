@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env*.local
+.env
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+.pytest_cache/
+tests/reports/
+.venv/
+data-awal.ndjson
